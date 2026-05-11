@@ -30,7 +30,7 @@ Particle particles[MAX_PARTICLES];
 
 void initText() {
     if (TTF_Init() == -1) return;
-    font = TTF_OpenFont("font.ttf", 20);
+    font = TTF_OpenFont("assets/font.ttf", 20);
 }
 
 void setupCameraProjection(float fovy, float aspect, float zNear, float zFar) {

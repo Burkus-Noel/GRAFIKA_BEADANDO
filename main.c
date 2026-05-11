@@ -49,16 +49,16 @@ int main(int argc, char* argv[]) {
     initText();
     setupCameraProjection(45.0f, 800.0f/600.0f, 0.1f, 500.0f);
     
-    stoneTexture  = loadTexture("stone.png");
-    ajtoTexture   = loadTexture("ajto.jpg");
-    floorTexture  = loadTexture("floor.jpg");
-    fireTexture   = loadTexture("tuz.png");
-    torchTexture  = loadTexture("torch.jpg");
-    helmetTexture = loadTexture("visor3.png");
-    swordTexture  = loadTexture("sword.png");
+    stoneTexture  = loadTexture("assets/stone.png");
+    ajtoTexture   = loadTexture("assets/ajto.jpg");
+    floorTexture  = loadTexture("assets/floor.jpg");
+    fireTexture   = loadTexture("assets/tuz.png");
+    torchTexture  = loadTexture("assets/torch.jpg");
+    helmetTexture = loadTexture("assets/visor3.png");
+    swordTexture  = loadTexture("assets/sword.png");
     
-    loadOBJ("minotaur.obj", &minoModel);
-    minoModel.texture = loadTexture("minotaur.png");
+    loadOBJ("assets/minotaur.obj", &minoModel);
+    minoModel.texture = loadTexture("assets/minotaur.png");
 
     SDL_SetRelativeMouseMode(SDL_TRUE);
     initFirstRoom();
